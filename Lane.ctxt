@@ -1,0 +1,7 @@
+#BlueJ class context
+comment0.target=Lane
+comment1.params=color\ key
+comment1.target=Lane(greenfoot.Color,\ java.lang.String)
+comment2.params=
+comment2.target=void\ createImage()
+numComments=3

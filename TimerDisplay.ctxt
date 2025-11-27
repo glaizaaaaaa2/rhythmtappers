@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=TimerDisplay
+comment1.params=mode
+comment1.target=TimerDisplay(java.lang.String)
+comment2.params=frames
+comment2.target=void\ update(int)
+comment3.params=frames
+comment3.target=void\ updateImage(int)
+numComments=4

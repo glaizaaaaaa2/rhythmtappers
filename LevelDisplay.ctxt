@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=LevelDisplay
+comment1.params=mode\ level
+comment1.target=LevelDisplay(java.lang.String,\ int)
+comment2.params=newLevel
+comment2.target=void\ updateLevel(int)
+comment3.params=
+comment3.target=void\ updateImage()
+numComments=4

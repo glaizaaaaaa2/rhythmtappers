@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=HighScoreWorld
+comment1.params=
+comment1.target=HighScoreWorld()
+comment2.params=
+comment2.target=void\ act()
+comment3.params=
+comment3.target=void\ spawnParticle()
+comment4.params=
+comment4.target=void\ prepare()
+comment5.params=bg\ x\ y
+comment5.target=void\ drawPixelCorner(greenfoot.GreenfootImage,\ int,\ int)
+numComments=6

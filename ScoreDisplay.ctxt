@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=ScoreDisplay
+comment1.params=
+comment1.target=ScoreDisplay()
+comment2.params=newScore
+comment2.target=void\ updateScore(int)
+comment3.params=
+comment3.target=void\ updateImage()
+numComments=4

@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=LevelCompleteButton
+comment1.params=action\ score\ level\ gameMode
+comment1.target=LevelCompleteButton(java.lang.String,\ int,\ int,\ java.lang.String)
+comment2.params=
+comment2.target=void\ act()
+comment3.params=hover
+comment3.target=void\ updateImage(boolean)
+numComments=4

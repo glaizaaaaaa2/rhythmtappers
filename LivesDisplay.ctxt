@@ -1,0 +1,11 @@
+#BlueJ class context
+comment0.target=LivesDisplay
+comment1.params=lives
+comment1.target=LivesDisplay(int)
+comment2.params=newLives
+comment2.target=void\ updateLives(int)
+comment3.params=
+comment3.target=void\ updateImage()
+comment4.params=img\ x\ y\ filled
+comment4.target=void\ drawHeart(greenfoot.GreenfootImage,\ int,\ int,\ boolean)
+numComments=5
